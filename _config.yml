@@ -117,4 +117,6 @@ head_scripts:
 # Google Analytics
 analytics:
   provider: "google-gtag"
-  tracking_id: "G-CTML5XJKSE"
+  google:
+    tracking_id: "G-CTML5XJKSE"
+    anonymize_ip: false
