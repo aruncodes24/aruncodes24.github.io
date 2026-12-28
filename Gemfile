@@ -4,3 +4,4 @@ gem "github-pages", group: :jekyll_plugins
 gem "jekyll-include-cache", group: :jekyll_plugins
 
 gem "html-proofer", "~> 5.0", group: :test
+gem "liquid", "4.0.4"
