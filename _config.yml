@@ -110,3 +110,6 @@ exclude:
 footer_scripts:
   - /assets/js/reading-progress.js
   - /assets/js/theme-toggle.js
+
+head_scripts:
+  - /assets/js/arun-navigation.js

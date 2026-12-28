@@ -1,0 +1,46 @@
+
+/* ===== Arun Codes: Compact Layout ===== */
+
+/* Page headings */
+#main h1:first-child,
+main h1:first-child {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+}
+
+#main h2,
+main h2 {
+  font-size: 1.4rem;
+}
+
+/* Blog cards */
+#post-list .card-wrapper {
+  margin-bottom: 1rem;
+}
+
+#post-list .card {
+  border-radius: 12px;
+}
+
+#post-list .card-body {
+  padding: 1rem;
+}
+
+#post-list .card-title {
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+#post-list .card-text {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* Navigation active state */
+#topbar a.active,
+#topbar nav a.active {
+  color: #38bdf8;
+  font-weight: 700;
+}
+

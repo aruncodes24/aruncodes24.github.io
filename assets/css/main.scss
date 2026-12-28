@@ -637,3 +637,909 @@ html[data-arun-theme="light"] .home-post-card__read-more {
 html[data-arun-theme="light"] .home-post-card__body h2 a:hover {
   color: #0284c7 !important;
 }
+
+/* ==========================================
+   ARUN CODES - COMPACT PAGE DESIGN
+   ========================================== */
+
+/* Page title: About, Categories, Tags */
+.page__header .page__title,
+h1.page__title {
+  font-size: 2rem !important;
+  line-height: 1.3 !important;
+  margin-bottom: 1rem !important;
+  letter-spacing: -0.7px;
+}
+
+/* Article and page headings */
+.page__content h1 {
+  font-size: 1.8rem;
+  line-height: 1.35;
+}
+
+.page__content h2 {
+  font-size: 1.4rem;
+  margin-top: 1.8em;
+}
+
+/* Compact blog cards */
+.blog-grid {
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.blog-card__image {
+  height: 170px;
+}
+
+.blog-card__placeholder {
+  height: 170px;
+}
+
+.blog-card__content {
+  padding: 16px;
+}
+
+.blog-card__title {
+  font-size: 18px;
+  line-height: 1.4;
+  min-height: auto;
+  margin-bottom: 8px !important;
+}
+
+.blog-card__excerpt {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Compact homepage post cards */
+.home-post-card {
+  gap: 18px;
+  padding: 18px 0;
+}
+
+.home-post-card__image {
+  flex-basis: 165px;
+  width: 165px;
+  height: 110px;
+}
+
+.home-post-card__body h2 {
+  font-size: 19px;
+}
+
+/* Active navigation */
+.greedy-nav a.arun-nav-active {
+  color: #38bdf8 !important;
+  font-weight: 700 !important;
+  border-bottom: 2px solid #38bdf8;
+}
+
+/* Light mode active navigation */
+html[data-arun-theme="light"] .greedy-nav a.arun-nav-active {
+  color: #0284c7 !important;
+  border-bottom-color: #0284c7;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .page__header .page__title,
+  h1.page__title {
+    font-size: 1.7rem !important;
+  }
+
+  .blog-grid {
+    gap: 18px;
+  }
+
+  .blog-card__image {
+    height: 190px;
+  }
+}
+
+
+/* =================================
+   FINAL COMPACT LAYOUT IMPROVEMENTS
+   ================================= */
+
+/* Reduce page headings */
+.page__header .page__title,
+h1.page__title,
+.home-intro h1 {
+  font-size: 1.65rem !important;
+  line-height: 1.3 !important;
+  margin-bottom: 0.8rem !important;
+}
+
+/* Blog grid */
+.blog-grid {
+  gap: 18px !important;
+  align-items: start !important;
+}
+
+/* Remove oversized equal-height cards */
+.blog-card {
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+/* Smaller thumbnails */
+.blog-card__image,
+.blog-card__placeholder {
+  height: 150px !important;
+}
+
+/* Compact card content */
+.blog-card__content {
+  padding: 14px !important;
+  min-height: 0 !important;
+}
+
+.blog-card__title {
+  font-size: 17px !important;
+  line-height: 1.4 !important;
+  min-height: 0 !important;
+  margin-bottom: 8px !important;
+}
+
+.blog-card__excerpt {
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+}
+
+.blog-card__read-more {
+  margin-top: 12px !important;
+  padding-top: 0 !important;
+}
+
+/* Compact homepage heading and spacing */
+.home-intro {
+  margin-bottom: 2rem !important;
+}
+
+/* Navigation active state */
+.greedy-nav a.arun-nav-active {
+  color: #38bdf8 !important;
+  border-bottom: 2px solid #38bdf8 !important;
+  font-weight: 700 !important;
+}
+
+html[data-arun-theme="light"] .greedy-nav a.arun-nav-active {
+  color: #0284c7 !important;
+  border-bottom-color: #0284c7 !important;
+}
+
+
+/* Align theme toggle with navigation links */
+.greedy-nav {
+  align-items: center;
+}
+
+.greedy-nav .arun-theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  align-self: center;
+  flex-shrink: 0;
+  margin: 0 0 0 16px !important;
+  width: 38px;
+  height: 38px;
+  line-height: 1;
+  padding: 0;
+  position: relative;
+  top: 0;
+}
+
+
+/* Home navigation icon */
+.greedy-nav a .fa-home {
+  font-size: 21px;
+  vertical-align: middle;
+  transition: color 0.2s ease;
+}
+
+.greedy-nav a:hover .fa-home {
+  color: #38bdf8;
+}
+
+
+/* Perfect Home icon navigation alignment */
+.greedy-nav .visible-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+}
+
+.greedy-nav .visible-links a .fa-home {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+  line-height: 1;
+  height: 22px;
+  width: 22px;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  top: 0;
+}
+
+/* Consistent navigation height */
+.greedy-nav .visible-links li {
+  display: flex;
+  align-items: center;
+}
+
+
+/* ==========================================
+   ARUN CODES - MOBILE RESPONSIVE FIX
+   ========================================== */
+
+@media screen and (max-width: 600px) {
+
+  /* Main page layout */
+  #main {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    margin: 0 auto !important;
+  }
+
+  .initial-content,
+  .page,
+  .archive {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  /* Author sidebar */
+  .sidebar {
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 24px !important;
+    padding: 0 !important;
+  }
+
+  .sidebar .author__avatar,
+  .sidebar .author__content,
+  .sidebar .author__urls-wrapper {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    text-align: left !important;
+  }
+
+  .sidebar .author__avatar {
+    margin-bottom: 12px;
+  }
+
+  .sidebar .author__avatar img {
+    max-width: 90px;
+    height: auto;
+  }
+
+  .sidebar .author__content {
+    margin-bottom: 12px;
+  }
+
+  .sidebar .author__name {
+    font-size: 18px;
+  }
+
+  .sidebar .author__bio {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-wrap: break-word;
+    line-height: 1.6;
+  }
+
+  /* Show social links without Follow button */
+  .sidebar .author__urls-wrapper button {
+    display: none !important;
+  }
+
+  .sidebar .author__urls {
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    width: 100% !important;
+    position: static !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    box-shadow: none !important;
+  }
+
+  /* Homepage content */
+  .home-intro {
+    margin-bottom: 24px !important;
+  }
+
+  .home-intro h1 {
+    font-size: 1.6rem !important;
+  }
+
+  .home-intro h2 {
+    font-size: 1.4rem !important;
+  }
+
+  /* Recent post cards */
+  .home-post-card {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 12px !important;
+    padding: 18px 0 !important;
+  }
+
+  .home-post-card__image {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 190px !important;
+    flex: none !important;
+  }
+
+  .home-post-card__body {
+    width: 100% !important;
+  }
+
+  /* Blog grid */
+  .blog-grid {
+    grid-template-columns: 1fr !important;
+    width: 100% !important;
+    gap: 18px !important;
+  }
+
+  .blog-card {
+    width: 100% !important;
+  }
+
+  .blog-card__image {
+    height: 190px !important;
+  }
+
+  /* Navigation */
+  .masthead__inner-wrap {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+
+  .site-title {
+    font-size: 15px !important;
+  }
+
+  .greedy-nav .visible-links a {
+    padding-left: 9px !important;
+    padding-right: 9px !important;
+  }
+
+  /* Prevent horizontal scrolling */
+  html,
+  body {
+    overflow-x: hidden !important;
+  }
+
+}
+
+
+/* ==========================================
+   MOBILE PROFILE - FINAL POLISH
+   ========================================== */
+
+@media screen and (max-width: 600px) {
+
+  /* Profile container */
+  .sidebar {
+    display: block !important;
+    float: none !important;
+    width: 100% !important;
+    margin: 0 0 18px !important;
+    padding: 12px 0 0 !important;
+  }
+
+  /* Profile image */
+  .sidebar .author__avatar {
+    display: block !important;
+    float: none !important;
+    position: static !important;
+    width: 100% !important;
+    margin: 0 0 12px !important;
+    text-align: center !important;
+  }
+
+  .sidebar .author__avatar img {
+    display: block !important;
+    float: none !important;
+    position: static !important;
+    width: 85px !important;
+    height: 85px !important;
+    max-width: 85px !important;
+    margin: 0 auto !important;
+    object-fit: cover;
+  }
+
+  /* Name and bio */
+  .sidebar .author__content {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    text-align: center !important;
+  }
+
+  .sidebar .author__name {
+    display: block !important;
+    margin: 0 0 6px !important;
+    font-size: 19px !important;
+  }
+
+  .sidebar .author__bio {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto 12px !important;
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
+  }
+
+  /* Social links */
+  .sidebar .author__urls-wrapper {
+    width: 100% !important;
+    margin: 0 !important;
+    border: none !important;
+    background: transparent !important;
+  }
+
+  .sidebar .author__urls-wrapper::before,
+  .sidebar .author__urls-wrapper::after {
+    display: none !important;
+  }
+
+  .sidebar .author__urls {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 10px 16px !important;
+    width: 100% !important;
+    padding: 8px 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  .sidebar .author__urls li {
+    margin: 0 !important;
+  }
+
+  /* Remove unnecessary gap before main content */
+  .initial-content {
+    padding-top: 0 !important;
+  }
+
+  .home-intro {
+    margin-top: 0 !important;
+  }
+
+}
+
+
+/* ==========================================
+   ARUN CODES - MOBILE & TABLET FINAL FIX
+   ========================================== */
+
+@media screen and (max-width: 900px) {
+
+  /* Switch to single-column layout */
+  #main {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 20px 16px !important;
+    margin: 0 auto !important;
+  }
+
+  .sidebar {
+    display: block !important;
+    float: none !important;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 30px !important;
+    padding: 0 !important;
+    text-align: center !important;
+  }
+
+  /* Profile image: separate row */
+  .sidebar .author__avatar {
+    display: block !important;
+    position: static !important;
+    float: none !important;
+    clear: both !important;
+    width: 100% !important;
+    margin: 0 0 12px !important;
+    text-align: center !important;
+  }
+
+  .sidebar .author__avatar img {
+    display: block !important;
+    position: static !important;
+    float: none !important;
+    width: 90px !important;
+    height: 90px !important;
+    max-width: 90px !important;
+    margin: 0 auto !important;
+    object-fit: cover !important;
+  }
+
+  /* Name must appear below image */
+  .sidebar .author__content {
+    display: block !important;
+    position: static !important;
+    float: none !important;
+    clear: both !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    text-align: center !important;
+  }
+
+  .sidebar .author__name {
+    display: block !important;
+    position: static !important;
+    clear: both !important;
+    margin: 0 0 8px !important;
+    font-size: 19px !important;
+  }
+
+  .sidebar .author__bio {
+    display: block !important;
+    width: 100% !important;
+    max-width: 480px !important;
+    margin: 0 auto 12px !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    text-align: center !important;
+  }
+
+  /* Remove Follow button */
+  .sidebar .author__urls-wrapper button {
+    display: none !important;
+  }
+
+  /* Social links */
+  .sidebar .author__urls-wrapper {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    margin: 0 !important;
+    text-align: center !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  .sidebar .author__urls-wrapper::before,
+  .sidebar .author__urls-wrapper::after {
+    display: none !important;
+  }
+
+  .sidebar .author__urls {
+    display: flex !important;
+    position: static !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 12px 18px !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 8px 0 !important;
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  .sidebar .author__urls li {
+    margin: 0 !important;
+  }
+
+  /* Main content */
+  .initial-content {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  .page,
+  .archive {
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+  }
+
+  /* Homepage */
+  .home-intro {
+    margin-top: 0 !important;
+  }
+
+  /* Post cards */
+  .home-post-card {
+    width: 100% !important;
+  }
+
+  .home-post-card__image {
+    max-width: 100% !important;
+  }
+
+}
+
+/* Smaller phone refinements */
+@media screen and (max-width: 480px) {
+
+  #main {
+    padding-left: 13px !important;
+    padding-right: 13px !important;
+  }
+
+  .sidebar {
+    margin-bottom: 24px !important;
+  }
+
+  .sidebar .author__avatar img {
+    width: 82px !important;
+    height: 82px !important;
+  }
+
+}
+
+
+/* ==========================================
+   ARUN CODES - TABLET & SMALL LAPTOP FIX
+   ========================================== */
+
+@media screen and (max-width: 1100px) {
+
+  /* Single-column page layout */
+  #main {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 20px !important;
+  }
+
+  .sidebar {
+    float: none !important;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 28px !important;
+    padding: 0 !important;
+    text-align: center !important;
+  }
+
+  /* Profile avatar */
+  .sidebar .author__avatar {
+    display: block !important;
+    float: none !important;
+    width: 100% !important;
+    margin: 0 0 12px !important;
+    text-align: center !important;
+  }
+
+  .sidebar .author__avatar img {
+    display: block !important;
+    width: 90px !important;
+    height: 90px !important;
+    max-width: 90px !important;
+    margin: 0 auto !important;
+    object-fit: cover !important;
+  }
+
+  /* Profile information */
+  .sidebar .author__content {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    text-align: center !important;
+  }
+
+  .sidebar .author__name {
+    display: block !important;
+    margin-bottom: 8px !important;
+  }
+
+  .sidebar .author__bio {
+    width: 100% !important;
+    max-width: 500px !important;
+    margin: 0 auto 12px !important;
+    text-align: center !important;
+  }
+
+  /* Remove Follow button */
+  .sidebar .author__urls-wrapper button {
+    display: none !important;
+  }
+
+  /* Social links */
+  .sidebar .author__urls-wrapper {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .sidebar .author__urls {
+    display: flex !important;
+    position: static !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+    gap: 12px 18px !important;
+    width: 100% !important;
+    padding: 8px 0 !important;
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  /* Main content */
+  .initial-content {
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  .page,
+  .archive {
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+  }
+
+}
+
+
+/* Fix mobile profile image and name overlap */
+@media screen and (max-width: 1100px) {
+
+  .sidebar .author__avatar {
+    display: block !important;
+    position: relative !important;
+    float: none !important;
+    height: 100px !important;
+    min-height: 100px !important;
+    margin: 0 auto 12px !important;
+    padding: 0 !important;
+    clear: both !important;
+  }
+
+  .sidebar .author__avatar img {
+    display: block !important;
+    position: relative !important;
+    width: 82px !important;
+    height: 82px !important;
+    margin: 0 auto !important;
+    top: 0 !important;
+  }
+
+  .sidebar .author__content {
+    display: block !important;
+    position: relative !important;
+    float: none !important;
+    clear: both !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    text-align: center !important;
+  }
+
+  .sidebar .author__name {
+    display: block !important;
+    position: static !important;
+    margin: 0 0 8px !important;
+    padding: 0 !important;
+    line-height: 1.4 !important;
+  }
+
+}
+
+
+/* Mobile profile spacing refinement */
+@media screen and (max-width: 1100px) {
+
+  /* Remove decorative arrow above profile */
+  .sidebar .author__urls-wrapper::before,
+  .sidebar .author__urls-wrapper::after {
+    display: none !important;
+    content: none !important;
+  }
+
+  /* Reduce avatar bottom spacing */
+  .sidebar .author__avatar {
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 auto 4px !important;
+    padding: 0 !important;
+  }
+
+  .sidebar .author__avatar img {
+    margin-bottom: 0 !important;
+  }
+
+  /* Bring name closer to picture */
+  .sidebar .author__content {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  .sidebar .author__name {
+    margin-top: 0 !important;
+    margin-bottom: 8px !important;
+  }
+
+}
+
+
+/* Completely remove author profile dropdown arrow */
+@media screen and (max-width: 1100px) {
+  .sidebar .author__urls-wrapper::before,
+  .sidebar .author__urls-wrapper::after,
+  .sidebar .author__urls::before,
+  .sidebar .author__urls::after,
+  .sidebar .author__urls-wrapper button::before,
+  .sidebar .author__urls-wrapper button::after {
+    display: none !important;
+    content: none !important;
+    border: 0 !important;
+  }
+}
+
+
+/* Keep ARUN CODES brand independent of active navigation */
+.masthead .site-title {
+  color: inherit !important;
+  border-bottom: none !important;
+  text-decoration: none !important;
+  font-weight: 700 !important;
+}
+
+
+/* Mobile Home icon - compact active indicator */
+@media screen and (max-width: 1100px) {
+
+  .greedy-nav .visible-links a.arun-nav-active[href="/"] {
+    width: 26px !important;
+    min-width: 26px !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 9px !important;
+    margin-right: 9px !important;
+    border-bottom: none !important;
+    position: relative;
+  }
+
+  .greedy-nav .visible-links a.arun-nav-active[href="/"]::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 26px;
+    height: 2px;
+    background: #38bdf8;
+  }
+
+}

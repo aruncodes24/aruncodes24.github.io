@@ -1,5 +1,5 @@
 main:
-  - title: "Home"
+  - title: '<i class="fas fa-home" title="Home" aria-label="Home"></i>'
     url: /
 
   - title: "Blog"
@@ -8,8 +8,3 @@ main:
   - title: "About"
     url: /about/
 
-  - title: "Categories"
-    url: /categories/
-
-  - title: "Tags"
-    url: /tags/
