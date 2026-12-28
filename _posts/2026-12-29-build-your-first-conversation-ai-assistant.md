@@ -4,16 +4,20 @@ categories:
 - Python
 date: 2026-12-29
 header:
-  teaser: /assets/images/posts/ollama-conversation-assistant/ollama-install.webp
+  teaser: /assets/images/posts/2026-12-29-build-your-first-conversation-ai-assistant/featured_image.webp
 tags:
 - ollama
 - python
 - qwen
 - local-ai
 - ai-assistant
+categories: [AI, Python]
 title: Build Your First Conversation AI Assistant with Ollama
+author: arun
+author_profile: true
+toc: true
 ---
-![Build Your First Conversation AI Assistant with Ollama](/assets/images/posts/2026-12-29-build-your-first-conversation-ai-assistant/featured_image.png){: .post-featured-image}
+![Build Your First Conversation AI Assistant with Ollama](/assets/images/posts/2026-12-29-build-your-first-conversation-ai-assistant/featured_image.webp){: .post-featured-image}
 I wanted to try running an AI model locally instead of depending on an
 online AI service for every experiment. I came across
 [Ollama](https://ollama.com/), which makes it simple to download and run
