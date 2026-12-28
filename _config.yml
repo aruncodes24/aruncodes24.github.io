@@ -6,7 +6,7 @@ description: >-
   in software engineering, backend development, cloud technologies,
   programming, and software architecture.
 
-url: "https://aruncodes24.github.io"
+url: "https://aruncodes.com"
 baseurl: ""
 repository: "aruncodes24/aruncodes24.github.io"
 
@@ -24,7 +24,7 @@ author:
   avatar: "/assets/img/profile.png"
   bio: "Building software, solving problems, and sharing what I learn."
   location: "India"
-  uri: "https://aruncodes24.github.io"
+  uri: "https://aruncodes.com"
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
@@ -38,7 +38,7 @@ authors:
     name: "ArunDas MK"
     avatar: "/assets/img/profile.png"
     bio: "Building software, solving problems, and sharing what I learn."
-    uri: "https://aruncodes24.github.io"
+    uri: "https://aruncodes.com"
     links:
       - label: "GitHub"
         icon: "fab fa-fw fa-github"
@@ -113,3 +113,8 @@ footer_scripts:
 
 head_scripts:
   - /assets/js/arun-navigation.js
+
+# Google Analytics
+analytics:
+  provider: "google-gtag"
+  tracking_id: "G-CTML5XJKSE"
