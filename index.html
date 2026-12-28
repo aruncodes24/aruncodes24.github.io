@@ -1,0 +1,42 @@
+---
+layout: single
+author_profile: true
+title: "Home"
+classes: wide
+---
+
+<div class="home-intro">
+  <h1>Building software. Sharing knowledge.</h1>
+  <p>
+    Hello, I'm Arun. I write about software engineering, backend development,
+    cloud technologies, architecture, and the things I learn while building software.
+  </p>
+  <p>
+    <a href="https://github.com/aruncodes24">GitHub ↗</a>
+    &nbsp; · &nbsp;
+    <a href="https://www.linkedin.com/in/mkarundas">LinkedIn ↗</a>
+  </p>
+</div>
+
+<h3 class="archive__subtitle">Recent Posts</h3>
+
+<div class="home-post-list">
+{% for post in site.posts %}
+  <article class="home-post-card">
+    <a class="home-post-card__image" href="{{ post.url | relative_url }}">
+      {% if post.header.teaser %}
+        <img src="{{ post.header.teaser | relative_url }}" alt="{{ post.title }}" loading="lazy">
+      {% else %}
+        <div class="home-post-placeholder">ARUN CODES</div>
+      {% endif %}
+    </a>
+
+    <div class="home-post-card__body">
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p class="home-post-card__date">{{ post.date | date: "%B %d, %Y" }}</p>
+      <p>{{ post.excerpt | strip_html | truncate: 160 }}</p>
+      <a class="home-post-card__read-more" href="{{ post.url | relative_url }}">Read article →</a>
+    </div>
+  </article>
+{% endfor %}
+</div>

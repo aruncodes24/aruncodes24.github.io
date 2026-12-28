@@ -1,0 +1,13 @@
+arun:
+  name: "ArunDas MK"
+  avatar: "/assets/img/profile.png"
+  bio: "Software engineer passionate about building applications, solving problems, and sharing knowledge."
+  location: "India"
+  uri: "https://aruncodes24.github.io"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/aruncodes24"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/mkarundas"

@@ -1,0 +1,112 @@
+# Site identity
+title: "ARUN CODES"
+name: "ArunDas MK"
+description: >-
+  A personal blog by Arun Das MK, sharing practical insights and experiences
+  in software engineering, backend development, cloud technologies,
+  programming, and software architecture.
+
+url: "https://aruncodes24.github.io"
+baseurl: ""
+repository: "aruncodes24/aruncodes24.github.io"
+
+# Theme
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "dark"
+
+# Language and timezone
+locale: "en-US"
+timezone: "Asia/Kolkata"
+
+# Author
+author:
+  name: "ArunDas MK"
+  avatar: "/assets/img/profile.png"
+  bio: "Building software, solving problems, and sharing what I learn."
+  location: "India"
+  uri: "https://aruncodes24.github.io"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/aruncodes24"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/mkarundas"
+
+authors:
+  arun:
+    name: "ArunDas MK"
+    avatar: "/assets/img/profile.png"
+    bio: "Building software, solving problems, and sharing what I learn."
+    uri: "https://aruncodes24.github.io"
+    links:
+      - label: "GitHub"
+        icon: "fab fa-fw fa-github"
+        url: "https://github.com/aruncodes24"
+      - label: "LinkedIn"
+        icon: "fab fa-fw fa-linkedin"
+        url: "https://www.linkedin.com/in/mkarundas"
+
+# Reading and pagination
+paginate: 10
+paginate_path: "/page:num/"
+
+# Plugins
+plugins:
+  - jekyll-include-cache
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-paginate
+  - jekyll-gist
+
+# Markdown and code highlighting
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# Collections
+include:
+  - _pages
+
+# Default layouts
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author: "ArunDas MK"
+      author_profile: true
+      read_time: true
+      show_date: true
+      comments: false
+      share: true
+      related: true
+      toc: true
+      toc_label: "On this page"
+      toc_icon: "list"
+
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+
+# Exclude files
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - README.md
+  - LICENSE
+  - tools
+
+footer_scripts:
+  - /assets/js/reading-progress.js
+  - /assets/js/theme-toggle.js
