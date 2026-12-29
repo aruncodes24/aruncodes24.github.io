@@ -20,7 +20,7 @@ toc: true
 ![Build Your First Conversation AI Assistant with Ollama](/assets/images/posts/2026-12-29-build-your-first-conversation-ai-assistant/featured_image.webp){: .post-featured-image}
 I wanted to try running an AI model locally instead of depending on an
 online AI service for every experiment. I came across
-[Ollama](https://ollama.com/), which makes it simple to download and run
+<a href="https://ollama.com/" target="_blank" rel="noopener noreferrer">Ollama</a>, which makes it simple to download and run
 language models on a local machine.
 
 In this post, I'll walk through how I set up Ollama, downloaded the
@@ -53,8 +53,7 @@ You can check by opening the terminal and running:
 python3 --version
 ```
 
-If Python is not installed, download it from the [official Python
-website](https://www.python.org/downloads/).
+If Python is not installed, download it from the <a href="https://www.python.org/downloads/" target="_blank" rel="noopener noreferrer">official Python website</a>.
 
 ## 2. Install Ollama
 
@@ -72,7 +71,7 @@ The installer downloads and sets up Ollama. After installation, the
 terminal](/assets/images/posts/2026-12-29-build-your-first-conversation-ai-assistant/ollama-install.webp)
 
 You can also follow the instructions for your operating system on the
-[Ollama download page](https://ollama.com/download).
+<a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer">Ollama download page</a>.
 
 ## 3. Download an AI model
 
@@ -379,6 +378,9 @@ When you're finished, type:
 quit
 ```
 
+![Conversation assistant quiting
+question](/assets/images/posts/2026-12-29-build-your-first-conversation-ai-assistant/quit-assistant.webp)
+
 That's it! We have built a small terminal-based AI assistant using
 Python and Ollama.
 
@@ -389,20 +391,32 @@ previous messages. Each request sends only the latest user question to
 the model. So, although we can ask multiple questions in the same run,
 the model does not automatically know what we discussed earlier.
 
+![Conversation assistant not remember previous
+question](/assets/images/posts/2026-12-29-build-your-first-conversation-ai-assistant/assistant-not-remeber-previous-message.webp)
+
+As you can see, the assistant couldn't remember that I had already told it my name in the previous message.
+
+If you look at our Python code, every time we send a question, we only pass the latest user message to the model. We are not sending the previous conversation along with it.
+
+So, even though we can ask multiple questions without restarting the program, the model treats each question as a new conversation.
+
 We can improve it later by storing the conversation history and sending
 previous messages along with each new question.
 
-## What's next?
+## Conclusion
 
-A few things I'd like to explore next:
+That was my first experience building a small AI assistant using Python and Ollama.
 
--   Add conversation history so the assistant can remember the current
-    chat.
--   Stream the response instead of waiting for the complete answer.
--   Add a simple web interface.
--   Try other models available in Ollama.
+We started by installing Ollama, downloading the Qwen model, and testing it from the terminal. Then we connected the model to Python and built a simple application where we can ask questions and get answers without depending on an online AI service.
 
-This was a good first step in understanding how a local language model
-can be connected to a Python application. The interesting part is that
-we can build on this small example and gradually turn it into something
-more useful.
+There is still room for improvement. Our assistant doesn't remember previous conversations yet, but that's something we can work on in another tutorial.
+
+What I liked most about this experiment is how simple it was to get started. With just a few lines of Python code, we were able to connect to a locally running AI model and build something useful.
+
+If you're interested in learning how AI applications work, I think this is a good place to start. Try it yourself, experiment with different models, and see what you can build!
+
+## Source Code
+
+You can find the complete Python code used in this tutorial on GitHub:
+
+<a href="https://github.com/aruncodes24/ai-learning-lab/tree/main/first_ai_assitant" target="_blank" rel="noopener noreferrer">View the complete source code on GitHub →</a>
