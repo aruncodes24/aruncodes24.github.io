@@ -125,9 +125,9 @@ analytics:
 comments:
   provider: "giscus"
   giscus:
-    repo_id: "R_kRgD0WYml_g"
+    repo_id: "R_kgD0WjYM_g"
     category_name: "Announcements"
-    category_id: "DIC_kwD0WYml_s4D07t0"
+    category_id: "DIC_kwD0WjYM_s4D07t0"
     discussion_term: "pathname"
     reactions_enabled: "1"
     theme: "preferred_color_scheme"
