@@ -72,6 +72,15 @@ kramdown:
 include:
   - _pages
 
+# Category and tag archives
+category_archive:
+  type: liquid
+  path: /categories/
+
+tag_archive:
+  type: liquid
+  path: /tags/
+
 # Default layouts
 defaults:
   - scope:
