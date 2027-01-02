@@ -11,6 +11,7 @@ tags:
 - qwen
 - local-ai
 - ai-assistant
+description: "Learn how to build a local AI assistant using Python and Ollama. Download Qwen3, connect it to Python, and create an interactive terminal chatbot."
 categories: [AI, Python]
 title: Build Your First Conversation AI Assistant with Ollama
 author: arun
@@ -420,3 +421,18 @@ If you're interested in learning how AI applications work, I think this is a goo
 You can find the complete Python code used in this tutorial on GitHub:
 
 <a href="https://github.com/aruncodes24/ai-learning-lab/tree/main/first_ai_assitant" target="_blank" rel="noopener noreferrer">View the complete source code on GitHub →</a>
+
+
+## What's next?
+
+Now that we have a basic AI assistant running, I wanted to
+improve it further.
+
+One limitation is that our assistant cannot remember previous
+messages. Every question is treated as a new conversation.
+
+In the next tutorial, I'll solve this by adding conversation
+history to our Python application.
+
+Read the next tutorial:
+<a href="/ai/python/2026/12/30/build-ai-assistant-with-conversation-memory.html" target="_blank" rel="noopener noreferrer">Add Conversation Memory to a Python AI Assistant with Ollama</a>

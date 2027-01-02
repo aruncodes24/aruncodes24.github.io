@@ -3,7 +3,7 @@ title: "Build an AI Assistant That Remembers Conversations with Ollama"
 date: 2026-12-30 12:00:00 +0530
 categories: [AI, Python]
 tags: [ollama, python, qwen, local-ai, ai-assistant, conversation-memory]
-description: "Learn how to add conversation history to a Python AI assistant using Ollama, so it can remember earlier messages during a chat."
+description: "Learn how to add conversation memory to a Python AI assistant using Ollama. Store chat history in a Python list and enable contextual follow-up questions."
 author: arun
 author_profile: true
 toc: true
