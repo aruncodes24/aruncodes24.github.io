@@ -1543,3 +1543,14 @@ html[data-arun-theme="light"] .greedy-nav a.arun-nav-active {
   }
 
 }
+
+/* Post description below title */
+.post-description {
+  font-size: 0.95em;
+  line-height: 1.6;
+  color: var(--global-text-color);
+  opacity: 0.75;
+  margin-top: 0.4em;
+  margin-bottom: 0.5em;
+  max-width: 850px;
+}
