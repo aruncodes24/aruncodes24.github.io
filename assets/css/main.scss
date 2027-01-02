@@ -1568,3 +1568,38 @@ html[data-arun-theme="light"] .greedy-nav a.arun-nav-active {
 .page__footer-copyright {
   margin-top: 1em;
 }
+
+/* Custom 404 page */
+.error-page {
+  text-align: center;
+  max-width: 650px;
+  margin: 3rem auto 5rem;
+  padding: 2rem 1rem;
+
+  .error-code {
+    font-size: clamp(5rem, 15vw, 9rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -5px;
+    opacity: 0.8;
+    margin-bottom: 1.5rem;
+  }
+
+  h2 {
+    margin-bottom: 1rem;
+  }
+
+  p {
+    color: var(--global-text-color);
+    opacity: 0.75;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+  }
+
+  .error-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
