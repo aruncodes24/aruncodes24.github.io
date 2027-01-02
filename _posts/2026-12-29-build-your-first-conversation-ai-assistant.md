@@ -1,7 +1,4 @@
 ---
-categories:
-- AI
-- Python
 date: 2026-12-29
 header:
   teaser: /assets/images/posts/2026-12-29-build-your-first-conversation-ai-assistant/featured_image.webp
