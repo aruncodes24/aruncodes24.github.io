@@ -150,5 +150,9 @@ footer:
   links:
     - label: "Privacy Policy"
       url: /privacy-policy/
+    - label: "Disclosure"
+      url: /disclosure/
+    - label: "Terms of Use"
+      url: /terms/
     - label: "Contact"
       url: /contact/
