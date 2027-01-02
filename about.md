@@ -7,39 +7,67 @@ author_profile: true
 
 # Hello, I'm Arun!
 
-I'm a Software Engineer with over 10 years of experience in software development, specialising in mobile application development and backend engineering.
+I'm a software engineer from India with over 10 years of experience building applications and solving real-world engineering problems.
 
-I enjoy building applications, solving complex technical problems, exploring new technologies, and turning ideas into practical software solutions.
+I enjoy working across different areas of software development, from backend systems and APIs to cloud infrastructure and application development. Over the years, I've had the opportunity to work with different technologies, explore new tools, and learn how software systems work behind the scenes.
 
-## What I Do
+## My Journey in Software Engineering
 
-My technical interests and areas of experience include:
+My journey in software development has been driven by curiosity and a desire to understand how things work.
 
-- **Mobile Development:** iOS, Swift, SwiftUI, Objective-C and Flutter
-- **Backend Development:** Node.js, NestJS, Python and FastAPI
-- **Application Development:** Designing and building scalable web and mobile applications
-- **Databases:** Database design, data modelling and API integration
-- **Software Engineering:** System design, architecture, debugging and performance optimisation
+I've worked with technologies across several areas:
 
-## Professional Journey
+- **Backend Development:** Node.js, Express.js, NestJS and Python FastAPI.
+- **Frontend Development:** React.js.
+- **Mobile Development:** Flutter, Swift and iOS development.
+- **Databases:** PostgreSQL, MongoDB and Supabase.
+- **Cloud & DevOps:** Google Cloud Platform, Microsoft Azure, AWS, Docker and CI/CD.
+- **Other Technologies:** Firebase, Git and application integrations.
 
-My software development journey began with iOS application development. Over the years, I've expanded my experience into backend engineering, application architecture and full-stack development.
+I'm particularly interested in backend architecture, distributed systems, cloud infrastructure and building reliable applications.
 
-I've worked across different stages of software development, from building mobile applications and developing APIs to analysing systems and designing technical solutions.
+## Exploring AI and New Technologies
 
-I enjoy continuously learning, experimenting with technologies and improving the way software is designed and built.
+Technology keeps evolving, and I enjoy exploring what's new.
 
-## Education
+Recently, I've been spending time learning about:
 
-I hold a Bachelor's degree in Computer Applications and continue to expand my knowledge through independent learning and professional development.
+- Generative AI and Large Language Models.
+- Retrieval-Augmented Generation (RAG).
+- AI agents and Model Context Protocol (MCP).
+- Local AI models and tools such as Ollama.
+- Building practical AI-powered applications.
 
-## About Arun Codes
+I believe the best way to understand a technology is to build something with it.
 
-Arun Codes is my personal space to document what I learn, share practical tutorials, explore programming concepts and write about real-world software engineering experiences.
+## Why ARUN CODES?
 
-You'll find articles covering mobile development, backend engineering, programming, system design and other topics from my learning and development journey.
+I started ARUN CODES as a place to document what I learn, share practical solutions and explain technical concepts in a simple way.
 
-**Learning, Building, and Everything In Between.**
+Many of the things I learn come from working on real projects, experimenting with new technologies and solving problems along the way.
 
-Thanks for stopping by!
+Instead of keeping those experiences to myself, I wanted to turn them into useful articles that other developers can learn from.
 
+## What You'll Find Here
+
+On this blog, I write about:
+
+- Software engineering and programming.
+- Backend development and API design.
+- Cloud technologies and DevOps.
+- Artificial Intelligence and AI applications.
+- Practical tutorials, experiments and troubleshooting.
+- Software architecture and engineering concepts.
+
+My goal is to keep the content practical, easy to understand and based on things I've explored or built.
+
+## Let's Connect
+
+I'm always interested in learning, sharing ideas and connecting with people who enjoy building software.
+
+You can find me here:
+
+- [GitHub](https://github.com/aruncodes24)
+- [LinkedIn](https://www.linkedin.com/in/mkarundas)
+
+Thanks for visiting ARUN CODES. I hope you find something useful here!

@@ -1554,3 +1554,17 @@ html[data-arun-theme="light"] .greedy-nav a.arun-nav-active {
   margin-bottom: 0.5em;
   max-width: 850px;
 }
+
+/* Footer navigation refinement */
+.page__footer nav {
+  margin-bottom: 1.2em;
+}
+
+.page__footer nav a {
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+.page__footer-copyright {
+  margin-top: 1em;
+}
